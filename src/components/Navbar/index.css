@@ -1,0 +1,52 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: white;
+
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.brand {
+  text-decoration: none;
+  color: #635bff;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-link {
+  text-decoration: none;
+  color: #0f172a;
+}
+
+.tryforfree-btn {
+  border: none;
+  background-color: #635bff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.logout-btn {
+  background: #fff;
+  border: 2px solid #ffdce0; /* soft pink border */
+  color: #b91c1c; /* deep red text */
+  padding: 8px 18px;
+  font-weight: 700;
+  border-radius: 8px; /* pill shape */
+  cursor: pointer;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+}
+
+.logout-btn:hover {
+  background: #fff7f8;
+  border-color: #ffb3bb;
+}

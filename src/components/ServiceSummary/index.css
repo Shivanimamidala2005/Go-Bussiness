@@ -1,0 +1,7 @@
+.sum-card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+}
